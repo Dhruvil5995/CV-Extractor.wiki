@@ -58,12 +58,10 @@
 
 ##  create latex file
 * write and save result into latex file 
+## 
 
- 
-
- 
     with open("final_doc.tex", "w") as f:  # create latex file and write
     f.write(result)    # result store in latex file**
-   
+## 
 
 
