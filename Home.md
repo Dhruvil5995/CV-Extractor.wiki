@@ -12,7 +12,7 @@
 **Extract information from CVs according to company requirements.**
 e.g.* Name, Address, Education, experience, etc.
 
-## 1)extract Name:## 
+## 1)extract Name:
 > use Spacy library
 > load ('en_core_web_lg') model -- large model for English.
 > convert CV(PDF) into a text string.
@@ -23,9 +23,9 @@ e.g.* Name, Address, Education, experience, etc.
 > add pattern which searches PROPN in POS
 > put all PROPN words in the list and take the first PROPN, Name of person in CV always written at starting 
 
-## 2)extract education, experience, addresses:## 
+## 2)extract education, experience, addresses:
  #  Extract the Whole section of education, experience, addresses from CV
- by doing extract whole section you get: # 
+ # by doing extract whole section you get: 
                                            1) university name (So no need to extract separately )
                                            2) Field of Study
                                            3)  
@@ -38,10 +38,11 @@ e.g.-    edu=['Bildung','Ausbildung','AUSBILDUNG','BILDUNG','EDUCATION','Educati
 > convert CV text into words(tokenization)
   words= nltk.word_tokenize(CV_text)
 > find Education or similar word from CV words and take starting index of that word.
-`   for variable in words:
-       if variable in edu:
-         start=words.index(variable)
-         st=start+1`
+`for variable in words:
+    if variable in edu:
+       start=words.index(variable)
+       st=start+1
+`
 > take randomly 30 to 25 words from start index. 
 `   end= st+25
     for item in words[st:end]:
