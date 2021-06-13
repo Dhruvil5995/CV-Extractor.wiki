@@ -38,7 +38,8 @@
 ## 5) create functions:
 * create Functions for each information and put all functions in one main function for better view.
 
-## def all_CV_information(cv):  # create another function....which contain all other functions
+## 
+    def all_CV_information(cv):  # create another function....which contain all other functions
        name= extract_name(cv)
        Dob=place_date_birth(cv)
        language=extract_language(cv)
@@ -52,12 +53,14 @@
     
     return  name,Dob,language, skill, hobbie, educ, exp, mail, cell,ad**
 
-### final_list= all_CV_information('020.pdf')### 
+### final_list= all_CV_information('020.pdf') 
 * create latex file
 * write and save result into latex file 
 
  
-**with open("final_doc.tex", "w") as f:  # create latex file and write
+**
+
+    #with open("final_doc.tex", "w") as f:  # create latex file and write
 
     #f.write(result)    # result store in latex file**
    
