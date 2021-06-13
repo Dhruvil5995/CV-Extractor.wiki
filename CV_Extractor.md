@@ -1,7 +1,8 @@
 ## 3)extract Skills, Hobbie, language:
 * convert CV text into words(tokenization)
 * create a list for Computer or other skills(manually)
-###       computer_skills= ['ABAP','ActionScript','Ada','ALGOL','Alice','APL','ASP','ASP.NET','Assembly Language',
+###       computer_skills =
+                          ['ABAP','ActionScript','Ada','ALGOL','Alice','APL','ASP','ASP.NET','Assembly Language',
                           'Awk','BBC Basic','C','C++','C','C#','COBOL','Cascading Style Sheets','D','Delphi',
                           'Dreamweaver','Erlang and Elixir','F#','FORTH','FORTRAN','Functional Programming',
                            'Go','Haskell','HTML','IDL','INTERCAL','Java','Javascript','Node','Bootstrap',
