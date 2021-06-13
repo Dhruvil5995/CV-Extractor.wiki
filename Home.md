@@ -32,19 +32,19 @@ e.g.* Name, Address, Education, experience, etc.
 
 > use nltk    
 > create a list and write education and similar words of education.
-* e.g.-    edu=['Bildung','Ausbildung','AUSBILDUNG','BILDUNG','EDUCATION','Education','Hochschul','HOCHSCHUL','Studium','STUDIUM',qualification]
-            ## for English and German language ## * 
+* e.g.- edu=['Bildung','Ausbildung','AUSBILDUNG','BILDUNG','EDUCATION','Education','Hochschul','HOCHSCHUL','Studium','STUDIUM',qualification]
+            ## for English and German language ## 
 
 > convert CV text into words(tokenization)
   words= nltk.word_tokenize(CV_text)
 > find Education or similar word from CV words and take starting index of that word.
-`for variable in words:
+*`for variable in words:
     if variable in edu:
        start=words.index(variable)
        st=start+1
 `
 > take randomly 30 to 25 words from start index. 
-`   end= st+25
+* `   end= st+25
     for item in words[st:end]:
        education_list.append(item)`
 
