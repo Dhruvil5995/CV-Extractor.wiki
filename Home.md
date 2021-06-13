@@ -30,9 +30,10 @@ e.g.* Name, Address, Education, experience, etc.
                                            2) Field of Study
                                            3)  
 
-> use nltk     > create a list and write education and similar words of education.
-e.g.-    edu=['Bildung','Ausbildung','AUSBILDUNG','BILDUNG','EDUCATION','Education','Hochschul','HOCHSCHUL','Studium','STUDIUM',qualification]
-            ## for English and German language ## 
+> use nltk    
+> create a list and write education and similar words of education.
+* e.g.-    edu=['Bildung','Ausbildung','AUSBILDUNG','BILDUNG','EDUCATION','Education','Hochschul','HOCHSCHUL','Studium','STUDIUM',qualification]
+            ## for English and German language ## * 
 
 > convert CV text into words(tokenization)
   words= nltk.word_tokenize(CV_text)
