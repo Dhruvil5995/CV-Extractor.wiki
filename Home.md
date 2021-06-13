@@ -1,4 +1,8 @@
+
+***
 ### CV-Extractor ###
+
+***
 
 > Extract useful information from CVs, resume
 > HR or company receives multiple CVs in a day, it is a time-consuming and very slow process to  review each CV one by one
@@ -21,7 +25,8 @@ e.g.* Name, Address, Education, experience, etc.
 
 2)extract education, experience, addresses:
  ** Extract the Whole section of education, experience, addresses from CV**
-# by doing extract whole section you get:  1) university name (So no need to extract separately )
+# by doing extract whole section you get: 
+                                           1) university name (So no need to extract separately )
                                            2) Field of Study
                                            3)  
 
