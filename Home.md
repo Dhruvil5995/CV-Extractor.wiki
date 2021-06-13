@@ -12,7 +12,7 @@
 **Extract information from CVs according to company requirements.**
 e.g.* Name, Address, Education, experience, etc.
 
-1)extract Name:
+## 1)extract Name:## 
 > use Spacy library
 > load ('en_core_web_lg') model -- large model for English.
 > convert CV(PDF) into a text string.
@@ -23,9 +23,9 @@ e.g.* Name, Address, Education, experience, etc.
 > add pattern which searches PROPN in POS
 > put all PROPN words in the list and take the first PROPN, Name of person in CV always written at starting 
 
-2)extract education, experience, addresses:
- ** Extract the Whole section of education, experience, addresses from CV**
-# by doing extract whole section you get: 
+## 2)extract education, experience, addresses:## 
+ #  Extract the Whole section of education, experience, addresses from CV
+ by doing extract whole section you get: # 
                                            1) university name (So no need to extract separately )
                                            2) Field of Study
                                            3)  
