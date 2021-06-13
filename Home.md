@@ -37,12 +37,13 @@ e.g.* Name, Address, Education, experience, etc.
 
 > convert CV text into words(tokenization)
   words= nltk.word_tokenize(CV_text)
-> find Education or similar word from CV words and take starting index of that word.
-*for variable in words:
-     if variable in edu:
-        start=words.index(variable)
-        st=start+1* 
+### find Education or similar word from CV words and take starting index of that word.
+                                                                                      for variable in words:
+                                                                                          if variable in edu:
+                                                                                             start=words.index(variable)
+                                                                                             st=start+1 
 
+    
 > take randomly 30 to 25 words from the start index. 
 *   end= st+25
     for item in words[st:end]:
