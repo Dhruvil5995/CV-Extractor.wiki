@@ -53,16 +53,15 @@
     
     return  name,Dob,language, skill, hobbie, educ, exp, mail, cell,ad**
 
-### final_list= all_CV_information('020.pdf') 
+## main function
+   final_list= all_CV_information('020.pdf') 
 * create latex file
 * write and save result into latex file 
 
  
 **
-
-    #with open("final_doc.tex", "w") as f:  # create latex file and write
-
-    #f.write(result)    # result store in latex file**
+with open("final_doc.tex", "w") as f:  # create latex file and write
+f.write(result)    # result store in latex file**
    
 
 
